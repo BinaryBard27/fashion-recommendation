@@ -125,7 +125,7 @@ This project is open source and available for educational purposes.
 
 ## 👨‍💻 Author
 
-Built by a Senior Machine Learning Engineer as a demonstration of Transfer Learning and Visual Similarity Search.
+Built by a simple learner as a demonstration of Transfer Learning and Visual Similarity Search.
 
 ---
 
